@@ -1,0 +1,3206 @@
+{
+  "generated_at": "2026-12-08 08:26:12",
+  "python": "3.11.2",
+  "elapsed_sec": 91.4,
+  "seeds": 8,
+  "ticks": 18,
+  "accuracy": {
+    "quantile_levels": [
+      0.5,
+      0.95,
+      0.99,
+      0.999
+    ],
+    "kinds": {
+      "fine": {
+        "quality": "exact",
+        "total_samples": 177042,
+        "usable_instances": 10,
+        "rows": [
+          {
+            "q": 0.5,
+            "estimated_ms": 42.84,
+            "truth_ms": 42.84,
+            "rel_error": 0.0,
+            "r_log": 0.0207,
+            "se_log": 0.0012,
+            "lo95_ms": 41.87,
+            "hi95_ms": 43.84
+          },
+          {
+            "q": 0.95,
+            "estimated_ms": 82.0,
+            "truth_ms": 81.72,
+            "rel_error": 0.0035,
+            "r_log": 0.0207,
+            "se_log": 0.0016,
+            "lo95_ms": 80.06,
+            "hi95_ms": 83.99
+          },
+          {
+            "q": 0.99,
+            "estimated_ms": 109.99,
+            "truth_ms": 109.8,
+            "rel_error": 0.0018,
+            "r_log": 0.0207,
+            "se_log": 0.0064,
+            "lo95_ms": 106.39,
+            "hi95_ms": 113.72
+          },
+          {
+            "q": 0.999,
+            "estimated_ms": 6953.62,
+            "truth_ms": 7395.56,
+            "rel_error": 0.0598,
+            "r_log": 0.0207,
+            "se_log": 0.0707,
+            "lo95_ms": 5930.05,
+            "hi95_ms": 8153.86
+          }
+        ]
+      },
+      "coarse": {
+        "quality": "approx_only",
+        "total_samples": 177042,
+        "usable_instances": 10,
+        "rows": [
+          {
+            "q": 0.5,
+            "estimated_ms": 36.06,
+            "truth_ms": 42.84,
+            "rel_error": 0.1583,
+            "r_log": 0.6931,
+            "se_log": 0.002,
+            "lo95_ms": 17.96,
+            "hi95_ms": 72.4
+          },
+          {
+            "q": 0.95,
+            "estimated_ms": 163.81,
+            "truth_ms": 81.72,
+            "rel_error": 1.0046,
+            "r_log": 0.6931,
+            "se_log": 0.0048,
+            "lo95_ms": 81.13,
+            "hi95_ms": 330.73
+          },
+          {
+            "q": 0.99,
+            "estimated_ms": 237.93,
+            "truth_ms": 109.8,
+            "rel_error": 1.167,
+            "r_log": 0.6931,
+            "se_log": 0.0022,
+            "lo95_ms": 118.45,
+            "hi95_ms": 477.93
+          },
+          {
+            "q": 0.999,
+            "estimated_ms": 7139.1,
+            "truth_ms": 7395.56,
+            "rel_error": 0.0347,
+            "r_log": 0.6931,
+            "se_log": 0.0891,
+            "lo95_ms": 2997.78,
+            "hi95_ms": 17001.49
+          }
+        ],
+        "raw_q99_bucket_ms": [
+          64.0,
+          256.0
+        ],
+        "truth_q99_ms": 109.8
+      },
+      "sketch": {
+        "quality": "approx_only",
+        "total_samples": 176151,
+        "usable_instances": 10,
+        "rows": [
+          {
+            "q": 0.5,
+            "estimated_ms": 41.85,
+            "truth_ms": 42.84,
+            "rel_error": 0.023,
+            "r_log": 0.03,
+            "se_log": 0.0018,
+            "lo95_ms": 40.47,
+            "hi95_ms": 43.28
+          },
+          {
+            "q": 0.95,
+            "estimated_ms": 83.15,
+            "truth_ms": 81.69,
+            "rel_error": 0.0178,
+            "r_log": 0.03,
+            "se_log": 0.0016,
+            "lo95_ms": 80.45,
+            "hi95_ms": 85.95
+          },
+          {
+            "q": 0.99,
+            "estimated_ms": 122.45,
+            "truth_ms": 109.74,
+            "rel_error": 0.1158,
+            "r_log": 0.0303,
+            "se_log": 0.0053,
+            "lo95_ms": 117.57,
+            "hi95_ms": 127.53
+          },
+          {
+            "q": 0.999,
+            "estimated_ms": 10315.81,
+            "truth_ms": 7345.49,
+            "rel_error": 0.4044,
+            "r_log": 0.0331,
+            "se_log": 0.1155,
+            "lo95_ms": 7957.21,
+            "hi95_ms": 13373.52
+          }
+        ]
+      }
+    },
+    "naive_contrast": {
+      "rows": [
+        {
+          "q": 0.5,
+          "pooled_truth_ms": 42.85,
+          "naive_avg_quantile_ms": 42.64,
+          "naive_rel_error": 0.0049,
+          "count_pooled_estimate_ms": 42.95,
+          "pooled_est_rel_error": 0.0024
+        },
+        {
+          "q": 0.95,
+          "pooled_truth_ms": 81.73,
+          "naive_avg_quantile_ms": 80.71,
+          "naive_rel_error": 0.0125,
+          "count_pooled_estimate_ms": 82.3,
+          "pooled_est_rel_error": 0.0069
+        },
+        {
+          "q": 0.99,
+          "pooled_truth_ms": 109.84,
+          "naive_avg_quantile_ms": 109.76,
+          "naive_rel_error": 0.0007,
+          "count_pooled_estimate_ms": 110.5,
+          "pooled_est_rel_error": 0.006
+        },
+        {
+          "q": 0.999,
+          "pooled_truth_ms": 7429.93,
+          "naive_avg_quantile_ms": 3564.89,
+          "naive_rel_error": 0.5202,
+          "count_pooled_estimate_ms": 8265.14,
+          "pooled_est_rel_error": 0.1124
+        }
+      ],
+      "note": "naive_average_quantiles 仅为题目禁止的反例实现"
+    },
+    "checks": [
+      {
+        "name": "fine-池化分位逼近真值(最大相对误差<0.20)",
+        "ok": true,
+        "detail": "q0.5:0.000；q0.95:0.004；q0.99:0.002；q0.999:0.060"
+      },
+      {
+        "name": "fine-q99-95%区间覆盖真值",
+        "ok": true,
+        "detail": "[106.4,113.7] vs truth 109.8"
+      },
+      {
+        "name": "coarse-q99-硬桶包含真值",
+        "ok": true,
+        "detail": "truth q99=109.8ms 位于粗桶 [64,256]"
+      },
+      {
+        "name": "coarse-分辨率不确定性下限传播",
+        "ok": true,
+        "detail": "merged q99 r_log=0.693 ≥ 0.60（0.5·ln4）"
+      },
+      {
+        "name": "coarse-自比仍为HOLD",
+        "ok": true,
+        "detail": "coarse cohort vs itself -> HOLD"
+      },
+      {
+        "name": "sketch-锚点重建恢复真值(q50/95/99 <15%)",
+        "ok": true,
+        "detail": "q0.5:0.023；q0.95:0.018；q0.99:0.116；q0.999:0.404"
+      },
+      {
+        "name": "sketch-草图误差界传播",
+        "ok": true,
+        "detail": "merged q99 r_log=0.030 ≥ sketch_eps 0.03 量级"
+      },
+      {
+        "name": "naive-平均p99.9严重低估(<真值60%)",
+        "ok": true,
+        "detail": "naive=3565ms vs truth=7430ms (rel err 0.52)"
+      },
+      {
+        "name": "count-pooled-合并p99.9贴近真值(<25%)",
+        "ok": true,
+        "detail": "pooled est=8265ms vs truth=7430ms (rel err 0.112)"
+      }
+    ],
+    "all_checks_passed": true
+  },
+  "experiment": {
+    "seeds": 8,
+    "scenarios": [
+      "healthy_fine",
+      "restart_churn",
+      "missing_reports",
+      "sketch_healthy",
+      "coarse_healthy",
+      "fast_regression",
+      "rare_peak_storm",
+      "transient_blip",
+      "error_storm"
+    ],
+    "strategies": [
+      "tiered",
+      "extend_first",
+      "pause_now"
+    ],
+    "table": {
+      "healthy_fine": {
+        "tiered": {
+          "n": 8,
+          "outcomes": {
+            "correct_release": 8
+          },
+          "mean_action_tick": null,
+          "mean_release_tick": 8.0,
+          "mean_harm_exposed_v2": 590.8,
+          "mean_harm_total_v2": 590.8,
+          "false_pause_rate": 0.0,
+          "correct_rate": 1.0
+        },
+        "extend_first": {
+          "n": 8,
+          "outcomes": {
+            "correct_release": 8
+          },
+          "mean_action_tick": null,
+          "mean_release_tick": 11.0,
+          "mean_harm_exposed_v2": 829.1,
+          "mean_harm_total_v2": 829.1,
+          "false_pause_rate": 0.0,
+          "correct_rate": 1.0
+        },
+        "pause_now": {
+          "n": 8,
+          "outcomes": {
+            "false_pause_benign": 8
+          },
+          "mean_action_tick": 3.0,
+          "mean_release_tick": null,
+          "mean_harm_exposed_v2": 53.6,
+          "mean_harm_total_v2": 53.6,
+          "false_pause_rate": 1.0,
+          "correct_rate": 0.0
+        }
+      },
+      "restart_churn": {
+        "tiered": {
+          "n": 8,
+          "outcomes": {
+            "correct_release": 8
+          },
+          "mean_action_tick": null,
+          "mean_release_tick": 8.0,
+          "mean_harm_exposed_v2": 588.6,
+          "mean_harm_total_v2": 588.6,
+          "false_pause_rate": 0.0,
+          "correct_rate": 1.0
+        },
+        "extend_first": {
+          "n": 8,
+          "outcomes": {
+            "correct_release": 8
+          },
+          "mean_action_tick": null,
+          "mean_release_tick": 11.0,
+          "mean_harm_exposed_v2": 826.5,
+          "mean_harm_total_v2": 826.5,
+          "false_pause_rate": 0.0,
+          "correct_rate": 1.0
+        },
+        "pause_now": {
+          "n": 8,
+          "outcomes": {
+            "false_pause_benign": 8
+          },
+          "mean_action_tick": 3.0,
+          "mean_release_tick": null,
+          "mean_harm_exposed_v2": 50.4,
+          "mean_harm_total_v2": 50.4,
+          "false_pause_rate": 1.0,
+          "correct_rate": 0.0
+        }
+      },
+      "missing_reports": {
+        "tiered": {
+          "n": 8,
+          "outcomes": {
+            "correct_release": 8
+          },
+          "mean_action_tick": null,
+          "mean_release_tick": 9.0,
+          "mean_harm_exposed_v2": 658.4,
+          "mean_harm_total_v2": 658.4,
+          "false_pause_rate": 0.0,
+          "correct_rate": 1.0
+        },
+        "extend_first": {
+          "n": 8,
+          "outcomes": {
+            "correct_release": 8
+          },
+          "mean_action_tick": null,
+          "mean_release_tick": 11.0,
+          "mean_harm_exposed_v2": 825.1,
+          "mean_harm_total_v2": 825.1,
+          "false_pause_rate": 0.0,
+          "correct_rate": 1.0
+        },
+        "pause_now": {
+          "n": 8,
+          "outcomes": {
+            "false_pause_benign": 8
+          },
+          "mean_action_tick": 3.0,
+          "mean_release_tick": null,
+          "mean_harm_exposed_v2": 52.2,
+          "mean_harm_total_v2": 52.2,
+          "false_pause_rate": 1.0,
+          "correct_rate": 0.0
+        }
+      },
+      "sketch_healthy": {
+        "tiered": {
+          "n": 8,
+          "outcomes": {
+            "correct_release": 8
+          },
+          "mean_action_tick": null,
+          "mean_release_tick": 9.5,
+          "mean_harm_exposed_v2": 769.1,
+          "mean_harm_total_v2": 769.1,
+          "false_pause_rate": 0.0,
+          "correct_rate": 1.0
+        },
+        "extend_first": {
+          "n": 8,
+          "outcomes": {
+            "correct_release": 8
+          },
+          "mean_action_tick": null,
+          "mean_release_tick": 13.25,
+          "mean_harm_exposed_v2": 1105.0,
+          "mean_harm_total_v2": 1105.0,
+          "false_pause_rate": 0.0,
+          "correct_rate": 1.0
+        },
+        "pause_now": {
+          "n": 8,
+          "outcomes": {
+            "false_pause_benign": 8
+          },
+          "mean_action_tick": 3.0,
+          "mean_release_tick": null,
+          "mean_harm_exposed_v2": 51.4,
+          "mean_harm_total_v2": 51.4,
+          "false_pause_rate": 1.0,
+          "correct_rate": 0.0
+        }
+      },
+      "coarse_healthy": {
+        "tiered": {
+          "n": 8,
+          "outcomes": {
+            "evidence_escalation": 8
+          },
+          "mean_action_tick": 7.0,
+          "mean_release_tick": null,
+          "mean_harm_exposed_v2": 64.2,
+          "mean_harm_total_v2": 64.2,
+          "false_pause_rate": 0.0,
+          "correct_rate": 1.0
+        },
+        "extend_first": {
+          "n": 8,
+          "outcomes": {
+            "evidence_escalation": 8
+          },
+          "mean_action_tick": 12.0,
+          "mean_release_tick": null,
+          "mean_harm_exposed_v2": 104.1,
+          "mean_harm_total_v2": 104.1,
+          "false_pause_rate": 0.0,
+          "correct_rate": 1.0
+        },
+        "pause_now": {
+          "n": 8,
+          "outcomes": {
+            "false_pause_benign": 8
+          },
+          "mean_action_tick": 3.0,
+          "mean_release_tick": null,
+          "mean_harm_exposed_v2": 53.6,
+          "mean_harm_total_v2": 53.6,
+          "false_pause_rate": 1.0,
+          "correct_rate": 0.0
+        }
+      },
+      "fast_regression": {
+        "tiered": {
+          "n": 8,
+          "outcomes": {
+            "correct_pause_regression": 8
+          },
+          "mean_action_tick": 0.0,
+          "mean_release_tick": null,
+          "mean_harm_exposed_v2": 11.8,
+          "mean_harm_total_v2": 11.8,
+          "false_pause_rate": 0.0,
+          "correct_rate": 1.0
+        },
+        "extend_first": {
+          "n": 8,
+          "outcomes": {
+            "correct_pause_regression": 8
+          },
+          "mean_action_tick": 3.0,
+          "mean_release_tick": null,
+          "mean_harm_exposed_v2": 49.4,
+          "mean_harm_total_v2": 49.4,
+          "false_pause_rate": 0.0,
+          "correct_rate": 1.0
+        },
+        "pause_now": {
+          "n": 8,
+          "outcomes": {
+            "correct_pause_regression": 8
+          },
+          "mean_action_tick": 0.0,
+          "mean_release_tick": null,
+          "mean_harm_exposed_v2": 11.8,
+          "mean_harm_total_v2": 11.8,
+          "false_pause_rate": 0.0,
+          "correct_rate": 1.0
+        }
+      },
+      "rare_peak_storm": {
+        "tiered": {
+          "n": 8,
+          "outcomes": {
+            "correct_pause_regression": 8
+          },
+          "mean_action_tick": 5.0,
+          "mean_release_tick": null,
+          "mean_harm_exposed_v2": 534.0,
+          "mean_harm_total_v2": 534.0,
+          "false_pause_rate": 0.0,
+          "correct_rate": 1.0
+        },
+        "extend_first": {
+          "n": 8,
+          "outcomes": {
+            "correct_pause_regression": 8
+          },
+          "mean_action_tick": 7.0,
+          "mean_release_tick": null,
+          "mean_harm_exposed_v2": 758.4,
+          "mean_harm_total_v2": 758.4,
+          "false_pause_rate": 0.0,
+          "correct_rate": 1.0
+        },
+        "pause_now": {
+          "n": 8,
+          "outcomes": {
+            "correct_pause_regression": 8
+          },
+          "mean_action_tick": 3.0,
+          "mean_release_tick": null,
+          "mean_harm_exposed_v2": 101.2,
+          "mean_harm_total_v2": 101.2,
+          "false_pause_rate": 0.0,
+          "correct_rate": 1.0
+        }
+      },
+      "transient_blip": {
+        "tiered": {
+          "n": 8,
+          "outcomes": {
+            "acute_event_contained": 8
+          },
+          "mean_action_tick": 0.0,
+          "mean_release_tick": null,
+          "mean_harm_exposed_v2": 8090.5,
+          "mean_harm_total_v2": 8090.5,
+          "false_pause_rate": 0.0,
+          "correct_rate": 1.0
+        },
+        "extend_first": {
+          "n": 8,
+          "outcomes": {
+            "missed_acute_event": 8
+          },
+          "mean_action_tick": null,
+          "mean_release_tick": 11.0,
+          "mean_harm_exposed_v2": 8911.5,
+          "mean_harm_total_v2": 8911.5,
+          "false_pause_rate": 0.0,
+          "correct_rate": 0.0
+        },
+        "pause_now": {
+          "n": 8,
+          "outcomes": {
+            "acute_event_contained": 8
+          },
+          "mean_action_tick": 0.0,
+          "mean_release_tick": null,
+          "mean_harm_exposed_v2": 8090.5,
+          "mean_harm_total_v2": 8090.5,
+          "false_pause_rate": 0.0,
+          "correct_rate": 1.0
+        }
+      },
+      "error_storm": {
+        "tiered": {
+          "n": 8,
+          "outcomes": {
+            "correct_pause_regression": 8
+          },
+          "mean_action_tick": 0.0,
+          "mean_release_tick": null,
+          "mean_harm_exposed_v2": 249.0,
+          "mean_harm_total_v2": 249.0,
+          "false_pause_rate": 0.0,
+          "correct_rate": 1.0
+        },
+        "extend_first": {
+          "n": 8,
+          "outcomes": {
+            "correct_pause_regression": 8
+          },
+          "mean_action_tick": 3.0,
+          "mean_release_tick": null,
+          "mean_harm_exposed_v2": 975.6,
+          "mean_harm_total_v2": 975.6,
+          "false_pause_rate": 0.0,
+          "correct_rate": 1.0
+        },
+        "pause_now": {
+          "n": 8,
+          "outcomes": {
+            "correct_pause_regression": 8
+          },
+          "mean_action_tick": 0.0,
+          "mean_release_tick": null,
+          "mean_harm_exposed_v2": 249.0,
+          "mean_harm_total_v2": 249.0,
+          "false_pause_rate": 0.0,
+          "correct_rate": 1.0
+        }
+      }
+    },
+    "records": [
+      {
+        "strategy": "tiered",
+        "scenario": "healthy_fine",
+        "seed": 0,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 8,
+        "harm_exposed_v2": 544,
+        "harm_total_v2": 544,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "healthy_fine",
+        "seed": 0,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 11,
+        "harm_exposed_v2": 758,
+        "harm_total_v2": 758,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "healthy_fine",
+        "seed": 0,
+        "outcome": "false_pause_benign",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 49,
+        "harm_total_v2": 49,
+        "pause_reason": "NAIVE_SHORT_WINDOW:i2@t3",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "restart_churn",
+        "seed": 0,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 8,
+        "harm_exposed_v2": 547,
+        "harm_total_v2": 547,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "restart_churn",
+        "seed": 0,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 11,
+        "harm_exposed_v2": 755,
+        "harm_total_v2": 755,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "restart_churn",
+        "seed": 0,
+        "outcome": "false_pause_benign",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 48,
+        "harm_total_v2": 48,
+        "pause_reason": "NAIVE_SHORT_WINDOW:i0@t3",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "missing_reports",
+        "seed": 0,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 9,
+        "harm_exposed_v2": 601,
+        "harm_total_v2": 601,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "missing_reports",
+        "seed": 0,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 11,
+        "harm_exposed_v2": 742,
+        "harm_total_v2": 742,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "missing_reports",
+        "seed": 0,
+        "outcome": "false_pause_benign",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 47,
+        "harm_total_v2": 47,
+        "pause_reason": "NAIVE_SHORT_WINDOW:i2@t3",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "sketch_healthy",
+        "seed": 0,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 11,
+        "harm_exposed_v2": 957,
+        "harm_total_v2": 957,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "sketch_healthy",
+        "seed": 0,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 13,
+        "harm_exposed_v2": 1078,
+        "harm_total_v2": 1078,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "sketch_healthy",
+        "seed": 0,
+        "outcome": "false_pause_benign",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 46,
+        "harm_total_v2": 46,
+        "pause_reason": "NAIVE_SHORT_WINDOW:i2@t3",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "coarse_healthy",
+        "seed": 0,
+        "outcome": "evidence_escalation",
+        "action_tick": 7,
+        "release_tick": null,
+        "harm_exposed_v2": 54,
+        "harm_total_v2": 54,
+        "pause_reason": "HOLD_CAP_ESCALATE:证据长期不足，升级人工/暂停推进",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "coarse_healthy",
+        "seed": 0,
+        "outcome": "evidence_escalation",
+        "action_tick": 12,
+        "release_tick": null,
+        "harm_exposed_v2": 87,
+        "harm_total_v2": 87,
+        "pause_reason": "EXTEND_CAP",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "coarse_healthy",
+        "seed": 0,
+        "outcome": "false_pause_benign",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 49,
+        "harm_total_v2": 49,
+        "pause_reason": "NAIVE_SHORT_WINDOW:i2@t3",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "fast_regression",
+        "seed": 0,
+        "outcome": "correct_pause_regression",
+        "action_tick": 0,
+        "release_tick": null,
+        "harm_exposed_v2": 9,
+        "harm_total_v2": 9,
+        "pause_reason": "TRIPWIRE_LATENCY:快速绊线：p99 保守比值下界 2.74 ≥ 2.0，立即暂停。",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "fast_regression",
+        "seed": 0,
+        "outcome": "correct_pause_regression",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 45,
+        "harm_total_v2": 45,
+        "pause_reason": "EXTEND_CONFIRMED:Q500_REGRESSION_CONFIRMED",
+        "final_decision": "BLOCK"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "fast_regression",
+        "seed": 0,
+        "outcome": "correct_pause_regression",
+        "action_tick": 0,
+        "release_tick": null,
+        "harm_exposed_v2": 9,
+        "harm_total_v2": 9,
+        "pause_reason": "NAIVE_AVG_Q99_RATIO=3.00@t0",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "rare_peak_storm",
+        "seed": 0,
+        "outcome": "correct_pause_regression",
+        "action_tick": 5,
+        "release_tick": null,
+        "harm_exposed_v2": 515,
+        "harm_total_v2": 515,
+        "pause_reason": "Q999_REGRESSION_CONFIRMED:p99.9 候选/基线=3.82，保守下界 2.97 ≥ 阻断线 1.5；回归已被分布证据确认（候选 33198ms vs 基线 8702ms）。",
+        "final_decision": "BLOCK"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "rare_peak_storm",
+        "seed": 0,
+        "outcome": "correct_pause_regression",
+        "action_tick": 7,
+        "release_tick": null,
+        "harm_exposed_v2": 736,
+        "harm_total_v2": 736,
+        "pause_reason": "EXTEND_CONFIRMED:Q999_REGRESSION_CONFIRMED",
+        "final_decision": "BLOCK"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "rare_peak_storm",
+        "seed": 0,
+        "outcome": "correct_pause_regression",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 98,
+        "harm_total_v2": 98,
+        "pause_reason": "NAIVE_SHORT_WINDOW:i2@t3",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "transient_blip",
+        "seed": 0,
+        "outcome": "acute_event_contained",
+        "action_tick": 0,
+        "release_tick": null,
+        "harm_exposed_v2": 8314,
+        "harm_total_v2": 8314,
+        "pause_reason": "TRIPWIRE_LATENCY:快速绊线：p99 保守比值下界 384.15 ≥ 2.0，立即暂停。",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "transient_blip",
+        "seed": 0,
+        "outcome": "missed_acute_event",
+        "action_tick": null,
+        "release_tick": 11,
+        "harm_exposed_v2": 9067,
+        "harm_total_v2": 9067,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "transient_blip",
+        "seed": 0,
+        "outcome": "acute_event_contained",
+        "action_tick": 0,
+        "release_tick": null,
+        "harm_exposed_v2": 8314,
+        "harm_total_v2": 8314,
+        "pause_reason": "NAIVE_AVG_Q99_RATIO=416.94@t0",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "error_storm",
+        "seed": 0,
+        "outcome": "correct_pause_regression",
+        "action_tick": 0,
+        "release_tick": null,
+        "harm_exposed_v2": 291,
+        "harm_total_v2": 291,
+        "pause_reason": "TRIPWIRE_ERROR_RATE:快速绊线：最新窗口错误率 Wilson 下界 3.02% > 1.0%，立即暂停。",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "error_storm",
+        "seed": 0,
+        "outcome": "correct_pause_regression",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 1056,
+        "harm_total_v2": 1056,
+        "pause_reason": "EXTEND_CONFIRMED:ERROR_RATE_BREACH",
+        "final_decision": "BLOCK"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "error_storm",
+        "seed": 0,
+        "outcome": "correct_pause_regression",
+        "action_tick": 0,
+        "release_tick": null,
+        "harm_exposed_v2": 291,
+        "harm_total_v2": 291,
+        "pause_reason": "NAIVE_ERROR_RATE=3.502%@t0",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "healthy_fine",
+        "seed": 1,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 8,
+        "harm_exposed_v2": 588,
+        "harm_total_v2": 588,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "healthy_fine",
+        "seed": 1,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 11,
+        "harm_exposed_v2": 855,
+        "harm_total_v2": 855,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "healthy_fine",
+        "seed": 1,
+        "outcome": "false_pause_benign",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 62,
+        "harm_total_v2": 62,
+        "pause_reason": "NAIVE_SHORT_WINDOW:i2@t3",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "restart_churn",
+        "seed": 1,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 8,
+        "harm_exposed_v2": 587,
+        "harm_total_v2": 587,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "restart_churn",
+        "seed": 1,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 11,
+        "harm_exposed_v2": 858,
+        "harm_total_v2": 858,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "restart_churn",
+        "seed": 1,
+        "outcome": "false_pause_benign",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 59,
+        "harm_total_v2": 59,
+        "pause_reason": "NAIVE_SHORT_WINDOW:i0@t3",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "missing_reports",
+        "seed": 1,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 9,
+        "harm_exposed_v2": 674,
+        "harm_total_v2": 674,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "missing_reports",
+        "seed": 1,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 11,
+        "harm_exposed_v2": 851,
+        "harm_total_v2": 851,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "missing_reports",
+        "seed": 1,
+        "outcome": "false_pause_benign",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 61,
+        "harm_total_v2": 61,
+        "pause_reason": "NAIVE_SHORT_WINDOW:i2@t3",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "sketch_healthy",
+        "seed": 1,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 14,
+        "harm_exposed_v2": 1203,
+        "harm_total_v2": 1203,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "sketch_healthy",
+        "seed": 1,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 17,
+        "harm_exposed_v2": 1737,
+        "harm_total_v2": 1737,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "sketch_healthy",
+        "seed": 1,
+        "outcome": "false_pause_benign",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 55,
+        "harm_total_v2": 55,
+        "pause_reason": "NAIVE_SHORT_WINDOW:i2@t3",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "coarse_healthy",
+        "seed": 1,
+        "outcome": "evidence_escalation",
+        "action_tick": 7,
+        "release_tick": null,
+        "harm_exposed_v2": 62,
+        "harm_total_v2": 62,
+        "pause_reason": "HOLD_CAP_ESCALATE:证据长期不足，升级人工/暂停推进",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "coarse_healthy",
+        "seed": 1,
+        "outcome": "evidence_escalation",
+        "action_tick": 12,
+        "release_tick": null,
+        "harm_exposed_v2": 101,
+        "harm_total_v2": 101,
+        "pause_reason": "EXTEND_CAP",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "coarse_healthy",
+        "seed": 1,
+        "outcome": "false_pause_benign",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 62,
+        "harm_total_v2": 62,
+        "pause_reason": "NAIVE_SHORT_WINDOW:i2@t3",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "fast_regression",
+        "seed": 1,
+        "outcome": "correct_pause_regression",
+        "action_tick": 0,
+        "release_tick": null,
+        "harm_exposed_v2": 12,
+        "harm_total_v2": 12,
+        "pause_reason": "TRIPWIRE_LATENCY:快速绊线：p99 保守比值下界 2.79 ≥ 2.0，立即暂停。",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "fast_regression",
+        "seed": 1,
+        "outcome": "correct_pause_regression",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 43,
+        "harm_total_v2": 43,
+        "pause_reason": "EXTEND_CONFIRMED:Q500_REGRESSION_CONFIRMED",
+        "final_decision": "BLOCK"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "fast_regression",
+        "seed": 1,
+        "outcome": "correct_pause_regression",
+        "action_tick": 0,
+        "release_tick": null,
+        "harm_exposed_v2": 12,
+        "harm_total_v2": 12,
+        "pause_reason": "NAIVE_AVG_Q99_RATIO=3.03@t0",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "rare_peak_storm",
+        "seed": 1,
+        "outcome": "correct_pause_regression",
+        "action_tick": 5,
+        "release_tick": null,
+        "harm_exposed_v2": 583,
+        "harm_total_v2": 583,
+        "pause_reason": "Q999_REGRESSION_CONFIRMED:p99.9 候选/基线=4.25，保守下界 3.56 ≥ 阻断线 1.5；回归已被分布证据确认（候选 35273ms vs 基线 8298ms）。",
+        "final_decision": "BLOCK"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "rare_peak_storm",
+        "seed": 1,
+        "outcome": "correct_pause_regression",
+        "action_tick": 7,
+        "release_tick": null,
+        "harm_exposed_v2": 784,
+        "harm_total_v2": 784,
+        "pause_reason": "EXTEND_CONFIRMED:Q999_REGRESSION_CONFIRMED",
+        "final_decision": "BLOCK"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "rare_peak_storm",
+        "seed": 1,
+        "outcome": "correct_pause_regression",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 124,
+        "harm_total_v2": 124,
+        "pause_reason": "NAIVE_SHORT_WINDOW:i2@t3",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "transient_blip",
+        "seed": 1,
+        "outcome": "acute_event_contained",
+        "action_tick": 0,
+        "release_tick": null,
+        "harm_exposed_v2": 8071,
+        "harm_total_v2": 8071,
+        "pause_reason": "TRIPWIRE_LATENCY:快速绊线：p99 保守比值下界 388.59 ≥ 2.0，立即暂停。",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "transient_blip",
+        "seed": 1,
+        "outcome": "missed_acute_event",
+        "action_tick": null,
+        "release_tick": 11,
+        "harm_exposed_v2": 8916,
+        "harm_total_v2": 8916,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "transient_blip",
+        "seed": 1,
+        "outcome": "acute_event_contained",
+        "action_tick": 0,
+        "release_tick": null,
+        "harm_exposed_v2": 8071,
+        "harm_total_v2": 8071,
+        "pause_reason": "NAIVE_AVG_Q99_RATIO=422.27@t0",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "error_storm",
+        "seed": 1,
+        "outcome": "correct_pause_regression",
+        "action_tick": 0,
+        "release_tick": null,
+        "harm_exposed_v2": 256,
+        "harm_total_v2": 256,
+        "pause_reason": "TRIPWIRE_ERROR_RATE:快速绊线：最新窗口错误率 Wilson 下界 2.71% > 1.0%，立即暂停。",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "error_storm",
+        "seed": 1,
+        "outcome": "correct_pause_regression",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 930,
+        "harm_total_v2": 930,
+        "pause_reason": "EXTEND_CONFIRMED:ERROR_RATE_BREACH",
+        "final_decision": "BLOCK"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "error_storm",
+        "seed": 1,
+        "outcome": "correct_pause_regression",
+        "action_tick": 0,
+        "release_tick": null,
+        "harm_exposed_v2": 256,
+        "harm_total_v2": 256,
+        "pause_reason": "NAIVE_ERROR_RATE=3.176%@t0",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "healthy_fine",
+        "seed": 2,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 8,
+        "harm_exposed_v2": 570,
+        "harm_total_v2": 570,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "healthy_fine",
+        "seed": 2,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 11,
+        "harm_exposed_v2": 859,
+        "harm_total_v2": 859,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "healthy_fine",
+        "seed": 2,
+        "outcome": "false_pause_benign",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 44,
+        "harm_total_v2": 44,
+        "pause_reason": "NAIVE_SHORT_WINDOW:i2@t3",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "restart_churn",
+        "seed": 2,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 8,
+        "harm_exposed_v2": 571,
+        "harm_total_v2": 571,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "restart_churn",
+        "seed": 2,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 11,
+        "harm_exposed_v2": 859,
+        "harm_total_v2": 859,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "restart_churn",
+        "seed": 2,
+        "outcome": "false_pause_benign",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 42,
+        "harm_total_v2": 42,
+        "pause_reason": "NAIVE_SHORT_WINDOW:i0@t3",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "missing_reports",
+        "seed": 2,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 9,
+        "harm_exposed_v2": 642,
+        "harm_total_v2": 642,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "missing_reports",
+        "seed": 2,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 11,
+        "harm_exposed_v2": 865,
+        "harm_total_v2": 865,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "missing_reports",
+        "seed": 2,
+        "outcome": "false_pause_benign",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 43,
+        "harm_total_v2": 43,
+        "pause_reason": "NAIVE_SHORT_WINDOW:i2@t3",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "sketch_healthy",
+        "seed": 2,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 9,
+        "harm_exposed_v2": 731,
+        "harm_total_v2": 731,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "sketch_healthy",
+        "seed": 2,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 14,
+        "harm_exposed_v2": 1240,
+        "harm_total_v2": 1240,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "sketch_healthy",
+        "seed": 2,
+        "outcome": "false_pause_benign",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 48,
+        "harm_total_v2": 48,
+        "pause_reason": "NAIVE_SHORT_WINDOW:i2@t3",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "coarse_healthy",
+        "seed": 2,
+        "outcome": "evidence_escalation",
+        "action_tick": 7,
+        "release_tick": null,
+        "harm_exposed_v2": 66,
+        "harm_total_v2": 66,
+        "pause_reason": "HOLD_CAP_ESCALATE:证据长期不足，升级人工/暂停推进",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "coarse_healthy",
+        "seed": 2,
+        "outcome": "evidence_escalation",
+        "action_tick": 12,
+        "release_tick": null,
+        "harm_exposed_v2": 99,
+        "harm_total_v2": 99,
+        "pause_reason": "EXTEND_CAP",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "coarse_healthy",
+        "seed": 2,
+        "outcome": "false_pause_benign",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 44,
+        "harm_total_v2": 44,
+        "pause_reason": "NAIVE_SHORT_WINDOW:i2@t3",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "fast_regression",
+        "seed": 2,
+        "outcome": "correct_pause_regression",
+        "action_tick": 0,
+        "release_tick": null,
+        "harm_exposed_v2": 11,
+        "harm_total_v2": 11,
+        "pause_reason": "TRIPWIRE_LATENCY:快速绊线：p99 保守比值下界 2.87 ≥ 2.0，立即暂停。",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "fast_regression",
+        "seed": 2,
+        "outcome": "correct_pause_regression",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 47,
+        "harm_total_v2": 47,
+        "pause_reason": "EXTEND_CONFIRMED:Q500_REGRESSION_CONFIRMED",
+        "final_decision": "BLOCK"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "fast_regression",
+        "seed": 2,
+        "outcome": "correct_pause_regression",
+        "action_tick": 0,
+        "release_tick": null,
+        "harm_exposed_v2": 11,
+        "harm_total_v2": 11,
+        "pause_reason": "NAIVE_AVG_Q99_RATIO=3.05@t0",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "rare_peak_storm",
+        "seed": 2,
+        "outcome": "correct_pause_regression",
+        "action_tick": 5,
+        "release_tick": null,
+        "harm_exposed_v2": 516,
+        "harm_total_v2": 516,
+        "pause_reason": "Q999_REGRESSION_CONFIRMED:p99.9 候选/基线=4.18，保守下界 3.41 ≥ 阻断线 1.5；回归已被分布证据确认（候选 31684ms vs 基线 7583ms）。",
+        "final_decision": "BLOCK"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "rare_peak_storm",
+        "seed": 2,
+        "outcome": "correct_pause_regression",
+        "action_tick": 7,
+        "release_tick": null,
+        "harm_exposed_v2": 762,
+        "harm_total_v2": 762,
+        "pause_reason": "EXTEND_CONFIRMED:Q999_REGRESSION_CONFIRMED",
+        "final_decision": "BLOCK"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "rare_peak_storm",
+        "seed": 2,
+        "outcome": "correct_pause_regression",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 83,
+        "harm_total_v2": 83,
+        "pause_reason": "NAIVE_SHORT_WINDOW:i2@t3",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "transient_blip",
+        "seed": 2,
+        "outcome": "acute_event_contained",
+        "action_tick": 0,
+        "release_tick": null,
+        "harm_exposed_v2": 8305,
+        "harm_total_v2": 8305,
+        "pause_reason": "TRIPWIRE_LATENCY:快速绊线：p99 保守比值下界 393.13 ≥ 2.0，立即暂停。",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "transient_blip",
+        "seed": 2,
+        "outcome": "missed_acute_event",
+        "action_tick": null,
+        "release_tick": 11,
+        "harm_exposed_v2": 9158,
+        "harm_total_v2": 9158,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "transient_blip",
+        "seed": 2,
+        "outcome": "acute_event_contained",
+        "action_tick": 0,
+        "release_tick": null,
+        "harm_exposed_v2": 8305,
+        "harm_total_v2": 8305,
+        "pause_reason": "NAIVE_AVG_Q99_RATIO=426.55@t0",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "error_storm",
+        "seed": 2,
+        "outcome": "correct_pause_regression",
+        "action_tick": 0,
+        "release_tick": null,
+        "harm_exposed_v2": 245,
+        "harm_total_v2": 245,
+        "pause_reason": "TRIPWIRE_ERROR_RATE:快速绊线：最新窗口错误率 Wilson 下界 2.51% > 1.0%，立即暂停。",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "error_storm",
+        "seed": 2,
+        "outcome": "correct_pause_regression",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 946,
+        "harm_total_v2": 946,
+        "pause_reason": "EXTEND_CONFIRMED:ERROR_RATE_BREACH",
+        "final_decision": "BLOCK"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "error_storm",
+        "seed": 2,
+        "outcome": "correct_pause_regression",
+        "action_tick": 0,
+        "release_tick": null,
+        "harm_exposed_v2": 245,
+        "harm_total_v2": 245,
+        "pause_reason": "NAIVE_ERROR_RATE=2.952%@t0",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "healthy_fine",
+        "seed": 3,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 8,
+        "harm_exposed_v2": 634,
+        "harm_total_v2": 634,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "healthy_fine",
+        "seed": 3,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 11,
+        "harm_exposed_v2": 864,
+        "harm_total_v2": 864,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "healthy_fine",
+        "seed": 3,
+        "outcome": "false_pause_benign",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 48,
+        "harm_total_v2": 48,
+        "pause_reason": "NAIVE_SHORT_WINDOW:i2@t3",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "restart_churn",
+        "seed": 3,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 8,
+        "harm_exposed_v2": 626,
+        "harm_total_v2": 626,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "restart_churn",
+        "seed": 3,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 11,
+        "harm_exposed_v2": 859,
+        "harm_total_v2": 859,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "restart_churn",
+        "seed": 3,
+        "outcome": "false_pause_benign",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 46,
+        "harm_total_v2": 46,
+        "pause_reason": "NAIVE_SHORT_WINDOW:i0@t3",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "missing_reports",
+        "seed": 3,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 9,
+        "harm_exposed_v2": 676,
+        "harm_total_v2": 676,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "missing_reports",
+        "seed": 3,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 11,
+        "harm_exposed_v2": 857,
+        "harm_total_v2": 857,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "missing_reports",
+        "seed": 3,
+        "outcome": "false_pause_benign",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 46,
+        "harm_total_v2": 46,
+        "pause_reason": "NAIVE_SHORT_WINDOW:i2@t3",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "sketch_healthy",
+        "seed": 3,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 8,
+        "harm_exposed_v2": 578,
+        "harm_total_v2": 578,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "sketch_healthy",
+        "seed": 3,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 17,
+        "harm_exposed_v2": 1477,
+        "harm_total_v2": 1477,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "sketch_healthy",
+        "seed": 3,
+        "outcome": "false_pause_benign",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 45,
+        "harm_total_v2": 45,
+        "pause_reason": "NAIVE_SHORT_WINDOW:i2@t3",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "coarse_healthy",
+        "seed": 3,
+        "outcome": "evidence_escalation",
+        "action_tick": 7,
+        "release_tick": null,
+        "harm_exposed_v2": 66,
+        "harm_total_v2": 66,
+        "pause_reason": "HOLD_CAP_ESCALATE:证据长期不足，升级人工/暂停推进",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "coarse_healthy",
+        "seed": 3,
+        "outcome": "evidence_escalation",
+        "action_tick": 12,
+        "release_tick": null,
+        "harm_exposed_v2": 104,
+        "harm_total_v2": 104,
+        "pause_reason": "EXTEND_CAP",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "coarse_healthy",
+        "seed": 3,
+        "outcome": "false_pause_benign",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 48,
+        "harm_total_v2": 48,
+        "pause_reason": "NAIVE_SHORT_WINDOW:i2@t3",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "fast_regression",
+        "seed": 3,
+        "outcome": "correct_pause_regression",
+        "action_tick": 0,
+        "release_tick": null,
+        "harm_exposed_v2": 8,
+        "harm_total_v2": 8,
+        "pause_reason": "TRIPWIRE_LATENCY:快速绊线：p99 保守比值下界 2.72 ≥ 2.0，立即暂停。",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "fast_regression",
+        "seed": 3,
+        "outcome": "correct_pause_regression",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 51,
+        "harm_total_v2": 51,
+        "pause_reason": "EXTEND_CONFIRMED:Q500_REGRESSION_CONFIRMED",
+        "final_decision": "BLOCK"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "fast_regression",
+        "seed": 3,
+        "outcome": "correct_pause_regression",
+        "action_tick": 0,
+        "release_tick": null,
+        "harm_exposed_v2": 8,
+        "harm_total_v2": 8,
+        "pause_reason": "NAIVE_AVG_Q99_RATIO=3.05@t0",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "rare_peak_storm",
+        "seed": 3,
+        "outcome": "correct_pause_regression",
+        "action_tick": 5,
+        "release_tick": null,
+        "harm_exposed_v2": 536,
+        "harm_total_v2": 536,
+        "pause_reason": "Q999_REGRESSION_CONFIRMED:p99.9 候选/基线=4.69，保守下界 3.89 ≥ 阻断线 1.5；回归已被分布证据确认（候选 37596ms vs 基线 8019ms）。",
+        "final_decision": "BLOCK"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "rare_peak_storm",
+        "seed": 3,
+        "outcome": "correct_pause_regression",
+        "action_tick": 7,
+        "release_tick": null,
+        "harm_exposed_v2": 775,
+        "harm_total_v2": 775,
+        "pause_reason": "EXTEND_CONFIRMED:Q999_REGRESSION_CONFIRMED",
+        "final_decision": "BLOCK"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "rare_peak_storm",
+        "seed": 3,
+        "outcome": "correct_pause_regression",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 85,
+        "harm_total_v2": 85,
+        "pause_reason": "NAIVE_SHORT_WINDOW:i2@t3",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "transient_blip",
+        "seed": 3,
+        "outcome": "acute_event_contained",
+        "action_tick": 0,
+        "release_tick": null,
+        "harm_exposed_v2": 7915,
+        "harm_total_v2": 7915,
+        "pause_reason": "TRIPWIRE_LATENCY:快速绊线：p99 保守比值下界 378.16 ≥ 2.0，立即暂停。",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "transient_blip",
+        "seed": 3,
+        "outcome": "missed_acute_event",
+        "action_tick": null,
+        "release_tick": 11,
+        "harm_exposed_v2": 8774,
+        "harm_total_v2": 8774,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "transient_blip",
+        "seed": 3,
+        "outcome": "acute_event_contained",
+        "action_tick": 0,
+        "release_tick": null,
+        "harm_exposed_v2": 7915,
+        "harm_total_v2": 7915,
+        "pause_reason": "NAIVE_AVG_Q99_RATIO=424.70@t0",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "error_storm",
+        "seed": 3,
+        "outcome": "correct_pause_regression",
+        "action_tick": 0,
+        "release_tick": null,
+        "harm_exposed_v2": 233,
+        "harm_total_v2": 233,
+        "pause_reason": "TRIPWIRE_ERROR_RATE:快速绊线：最新窗口错误率 Wilson 下界 2.49% > 1.0%，立即暂停。",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "error_storm",
+        "seed": 3,
+        "outcome": "correct_pause_regression",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 966,
+        "harm_total_v2": 966,
+        "pause_reason": "EXTEND_CONFIRMED:ERROR_RATE_BREACH",
+        "final_decision": "BLOCK"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "error_storm",
+        "seed": 3,
+        "outcome": "correct_pause_regression",
+        "action_tick": 0,
+        "release_tick": null,
+        "harm_exposed_v2": 233,
+        "harm_total_v2": 233,
+        "pause_reason": "NAIVE_ERROR_RATE=2.946%@t0",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "healthy_fine",
+        "seed": 4,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 8,
+        "harm_exposed_v2": 588,
+        "harm_total_v2": 588,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "healthy_fine",
+        "seed": 4,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 11,
+        "harm_exposed_v2": 779,
+        "harm_total_v2": 779,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "healthy_fine",
+        "seed": 4,
+        "outcome": "false_pause_benign",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 49,
+        "harm_total_v2": 49,
+        "pause_reason": "NAIVE_SHORT_WINDOW:i2@t3",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "restart_churn",
+        "seed": 4,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 8,
+        "harm_exposed_v2": 588,
+        "harm_total_v2": 588,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "restart_churn",
+        "seed": 4,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 11,
+        "harm_exposed_v2": 783,
+        "harm_total_v2": 783,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "restart_churn",
+        "seed": 4,
+        "outcome": "false_pause_benign",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 43,
+        "harm_total_v2": 43,
+        "pause_reason": "NAIVE_SHORT_WINDOW:i0@t3",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "missing_reports",
+        "seed": 4,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 9,
+        "harm_exposed_v2": 629,
+        "harm_total_v2": 629,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "missing_reports",
+        "seed": 4,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 11,
+        "harm_exposed_v2": 774,
+        "harm_total_v2": 774,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "missing_reports",
+        "seed": 4,
+        "outcome": "false_pause_benign",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 49,
+        "harm_total_v2": 49,
+        "pause_reason": "NAIVE_SHORT_WINDOW:i2@t3",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "sketch_healthy",
+        "seed": 4,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 8,
+        "harm_exposed_v2": 590,
+        "harm_total_v2": 590,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "sketch_healthy",
+        "seed": 4,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 11,
+        "harm_exposed_v2": 784,
+        "harm_total_v2": 784,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "sketch_healthy",
+        "seed": 4,
+        "outcome": "false_pause_benign",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 57,
+        "harm_total_v2": 57,
+        "pause_reason": "NAIVE_SHORT_WINDOW:i2@t3",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "coarse_healthy",
+        "seed": 4,
+        "outcome": "evidence_escalation",
+        "action_tick": 7,
+        "release_tick": null,
+        "harm_exposed_v2": 66,
+        "harm_total_v2": 66,
+        "pause_reason": "HOLD_CAP_ESCALATE:证据长期不足，升级人工/暂停推进",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "coarse_healthy",
+        "seed": 4,
+        "outcome": "evidence_escalation",
+        "action_tick": 12,
+        "release_tick": null,
+        "harm_exposed_v2": 108,
+        "harm_total_v2": 108,
+        "pause_reason": "EXTEND_CAP",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "coarse_healthy",
+        "seed": 4,
+        "outcome": "false_pause_benign",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 49,
+        "harm_total_v2": 49,
+        "pause_reason": "NAIVE_SHORT_WINDOW:i2@t3",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "fast_regression",
+        "seed": 4,
+        "outcome": "correct_pause_regression",
+        "action_tick": 0,
+        "release_tick": null,
+        "harm_exposed_v2": 13,
+        "harm_total_v2": 13,
+        "pause_reason": "TRIPWIRE_LATENCY:快速绊线：p99 保守比值下界 2.78 ≥ 2.0，立即暂停。",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "fast_regression",
+        "seed": 4,
+        "outcome": "correct_pause_regression",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 51,
+        "harm_total_v2": 51,
+        "pause_reason": "EXTEND_CONFIRMED:Q500_REGRESSION_CONFIRMED",
+        "final_decision": "BLOCK"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "fast_regression",
+        "seed": 4,
+        "outcome": "correct_pause_regression",
+        "action_tick": 0,
+        "release_tick": null,
+        "harm_exposed_v2": 13,
+        "harm_total_v2": 13,
+        "pause_reason": "NAIVE_AVG_Q99_RATIO=2.92@t0",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "rare_peak_storm",
+        "seed": 4,
+        "outcome": "correct_pause_regression",
+        "action_tick": 5,
+        "release_tick": null,
+        "harm_exposed_v2": 511,
+        "harm_total_v2": 511,
+        "pause_reason": "Q999_REGRESSION_CONFIRMED:p99.9 候选/基线=4.72，保守下界 3.83 ≥ 阻断线 1.5；回归已被分布证据确认（候选 36854ms vs 基线 7804ms）。",
+        "final_decision": "BLOCK"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "rare_peak_storm",
+        "seed": 4,
+        "outcome": "correct_pause_regression",
+        "action_tick": 7,
+        "release_tick": null,
+        "harm_exposed_v2": 713,
+        "harm_total_v2": 713,
+        "pause_reason": "EXTEND_CONFIRMED:Q999_REGRESSION_CONFIRMED",
+        "final_decision": "BLOCK"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "rare_peak_storm",
+        "seed": 4,
+        "outcome": "correct_pause_regression",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 99,
+        "harm_total_v2": 99,
+        "pause_reason": "NAIVE_SHORT_WINDOW:i2@t3",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "transient_blip",
+        "seed": 4,
+        "outcome": "acute_event_contained",
+        "action_tick": 0,
+        "release_tick": null,
+        "harm_exposed_v2": 7814,
+        "harm_total_v2": 7814,
+        "pause_reason": "TRIPWIRE_LATENCY:快速绊线：p99 保守比值下界 383.19 ≥ 2.0，立即暂停。",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "transient_blip",
+        "seed": 4,
+        "outcome": "missed_acute_event",
+        "action_tick": null,
+        "release_tick": 11,
+        "harm_exposed_v2": 8584,
+        "harm_total_v2": 8584,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "transient_blip",
+        "seed": 4,
+        "outcome": "acute_event_contained",
+        "action_tick": 0,
+        "release_tick": null,
+        "harm_exposed_v2": 7814,
+        "harm_total_v2": 7814,
+        "pause_reason": "NAIVE_AVG_Q99_RATIO=406.37@t0",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "error_storm",
+        "seed": 4,
+        "outcome": "correct_pause_regression",
+        "action_tick": 0,
+        "release_tick": null,
+        "harm_exposed_v2": 248,
+        "harm_total_v2": 248,
+        "pause_reason": "TRIPWIRE_ERROR_RATE:快速绊线：最新窗口错误率 Wilson 下界 2.70% > 1.0%，立即暂停。",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "error_storm",
+        "seed": 4,
+        "outcome": "correct_pause_regression",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 987,
+        "harm_total_v2": 987,
+        "pause_reason": "EXTEND_CONFIRMED:ERROR_RATE_BREACH",
+        "final_decision": "BLOCK"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "error_storm",
+        "seed": 4,
+        "outcome": "correct_pause_regression",
+        "action_tick": 0,
+        "release_tick": null,
+        "harm_exposed_v2": 248,
+        "harm_total_v2": 248,
+        "pause_reason": "NAIVE_ERROR_RATE=3.177%@t0",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "healthy_fine",
+        "seed": 5,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 8,
+        "harm_exposed_v2": 599,
+        "harm_total_v2": 599,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "healthy_fine",
+        "seed": 5,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 11,
+        "harm_exposed_v2": 822,
+        "harm_total_v2": 822,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "healthy_fine",
+        "seed": 5,
+        "outcome": "false_pause_benign",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 62,
+        "harm_total_v2": 62,
+        "pause_reason": "NAIVE_SHORT_WINDOW:i2@t3",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "restart_churn",
+        "seed": 5,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 8,
+        "harm_exposed_v2": 594,
+        "harm_total_v2": 594,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "restart_churn",
+        "seed": 5,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 11,
+        "harm_exposed_v2": 816,
+        "harm_total_v2": 816,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "restart_churn",
+        "seed": 5,
+        "outcome": "false_pause_benign",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 60,
+        "harm_total_v2": 60,
+        "pause_reason": "NAIVE_SHORT_WINDOW:i0@t3",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "missing_reports",
+        "seed": 5,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 9,
+        "harm_exposed_v2": 687,
+        "harm_total_v2": 687,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "missing_reports",
+        "seed": 5,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 11,
+        "harm_exposed_v2": 822,
+        "harm_total_v2": 822,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "missing_reports",
+        "seed": 5,
+        "outcome": "false_pause_benign",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 61,
+        "harm_total_v2": 61,
+        "pause_reason": "NAIVE_SHORT_WINDOW:i2@t3",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "sketch_healthy",
+        "seed": 5,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 10,
+        "harm_exposed_v2": 912,
+        "harm_total_v2": 912,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "sketch_healthy",
+        "seed": 5,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 11,
+        "harm_exposed_v2": 795,
+        "harm_total_v2": 795,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "sketch_healthy",
+        "seed": 5,
+        "outcome": "false_pause_benign",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 55,
+        "harm_total_v2": 55,
+        "pause_reason": "NAIVE_SHORT_WINDOW:i2@t3",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "coarse_healthy",
+        "seed": 5,
+        "outcome": "evidence_escalation",
+        "action_tick": 7,
+        "release_tick": null,
+        "harm_exposed_v2": 78,
+        "harm_total_v2": 78,
+        "pause_reason": "HOLD_CAP_ESCALATE:证据长期不足，升级人工/暂停推进",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "coarse_healthy",
+        "seed": 5,
+        "outcome": "evidence_escalation",
+        "action_tick": 12,
+        "release_tick": null,
+        "harm_exposed_v2": 125,
+        "harm_total_v2": 125,
+        "pause_reason": "EXTEND_CAP",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "coarse_healthy",
+        "seed": 5,
+        "outcome": "false_pause_benign",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 62,
+        "harm_total_v2": 62,
+        "pause_reason": "NAIVE_SHORT_WINDOW:i2@t3",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "fast_regression",
+        "seed": 5,
+        "outcome": "correct_pause_regression",
+        "action_tick": 0,
+        "release_tick": null,
+        "harm_exposed_v2": 17,
+        "harm_total_v2": 17,
+        "pause_reason": "TRIPWIRE_LATENCY:快速绊线：p99 保守比值下界 2.67 ≥ 2.0，立即暂停。",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "fast_regression",
+        "seed": 5,
+        "outcome": "correct_pause_regression",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 60,
+        "harm_total_v2": 60,
+        "pause_reason": "EXTEND_CONFIRMED:Q500_REGRESSION_CONFIRMED",
+        "final_decision": "BLOCK"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "fast_regression",
+        "seed": 5,
+        "outcome": "correct_pause_regression",
+        "action_tick": 0,
+        "release_tick": null,
+        "harm_exposed_v2": 17,
+        "harm_total_v2": 17,
+        "pause_reason": "NAIVE_AVG_Q99_RATIO=2.93@t0",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "rare_peak_storm",
+        "seed": 5,
+        "outcome": "correct_pause_regression",
+        "action_tick": 5,
+        "release_tick": null,
+        "harm_exposed_v2": 537,
+        "harm_total_v2": 537,
+        "pause_reason": "Q999_REGRESSION_CONFIRMED:p99.9 候选/基线=4.44，保守下界 3.69 ≥ 阻断线 1.5；回归已被分布证据确认（候选 34215ms vs 基线 7705ms）。",
+        "final_decision": "BLOCK"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "rare_peak_storm",
+        "seed": 5,
+        "outcome": "correct_pause_regression",
+        "action_tick": 7,
+        "release_tick": null,
+        "harm_exposed_v2": 788,
+        "harm_total_v2": 788,
+        "pause_reason": "EXTEND_CONFIRMED:Q999_REGRESSION_CONFIRMED",
+        "final_decision": "BLOCK"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "rare_peak_storm",
+        "seed": 5,
+        "outcome": "correct_pause_regression",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 115,
+        "harm_total_v2": 115,
+        "pause_reason": "NAIVE_SHORT_WINDOW:i2@t3",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "transient_blip",
+        "seed": 5,
+        "outcome": "acute_event_contained",
+        "action_tick": 0,
+        "release_tick": null,
+        "harm_exposed_v2": 8348,
+        "harm_total_v2": 8348,
+        "pause_reason": "TRIPWIRE_LATENCY:快速绊线：p99 保守比值下界 380.16 ≥ 2.0，立即暂停。",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "transient_blip",
+        "seed": 5,
+        "outcome": "missed_acute_event",
+        "action_tick": null,
+        "release_tick": 11,
+        "harm_exposed_v2": 9157,
+        "harm_total_v2": 9157,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "transient_blip",
+        "seed": 5,
+        "outcome": "acute_event_contained",
+        "action_tick": 0,
+        "release_tick": null,
+        "harm_exposed_v2": 8348,
+        "harm_total_v2": 8348,
+        "pause_reason": "NAIVE_AVG_Q99_RATIO=409.44@t0",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "error_storm",
+        "seed": 5,
+        "outcome": "correct_pause_regression",
+        "action_tick": 0,
+        "release_tick": null,
+        "harm_exposed_v2": 231,
+        "harm_total_v2": 231,
+        "pause_reason": "TRIPWIRE_ERROR_RATE:快速绊线：最新窗口错误率 Wilson 下界 2.34% > 1.0%，立即暂停。",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "error_storm",
+        "seed": 5,
+        "outcome": "correct_pause_regression",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 958,
+        "harm_total_v2": 958,
+        "pause_reason": "EXTEND_CONFIRMED:ERROR_RATE_BREACH",
+        "final_decision": "BLOCK"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "error_storm",
+        "seed": 5,
+        "outcome": "correct_pause_regression",
+        "action_tick": 0,
+        "release_tick": null,
+        "harm_exposed_v2": 231,
+        "harm_total_v2": 231,
+        "pause_reason": "NAIVE_ERROR_RATE=2.771%@t0",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "healthy_fine",
+        "seed": 6,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 8,
+        "harm_exposed_v2": 584,
+        "harm_total_v2": 584,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "healthy_fine",
+        "seed": 6,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 11,
+        "harm_exposed_v2": 863,
+        "harm_total_v2": 863,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "healthy_fine",
+        "seed": 6,
+        "outcome": "false_pause_benign",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 53,
+        "harm_total_v2": 53,
+        "pause_reason": "NAIVE_SHORT_WINDOW:i2@t3",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "restart_churn",
+        "seed": 6,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 8,
+        "harm_exposed_v2": 577,
+        "harm_total_v2": 577,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "restart_churn",
+        "seed": 6,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 11,
+        "harm_exposed_v2": 857,
+        "harm_total_v2": 857,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "restart_churn",
+        "seed": 6,
+        "outcome": "false_pause_benign",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 49,
+        "harm_total_v2": 49,
+        "pause_reason": "NAIVE_SHORT_WINDOW:i0@t3",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "missing_reports",
+        "seed": 6,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 9,
+        "harm_exposed_v2": 690,
+        "harm_total_v2": 690,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "missing_reports",
+        "seed": 6,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 11,
+        "harm_exposed_v2": 860,
+        "harm_total_v2": 860,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "missing_reports",
+        "seed": 6,
+        "outcome": "false_pause_benign",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 51,
+        "harm_total_v2": 51,
+        "pause_reason": "NAIVE_SHORT_WINDOW:i2@t3",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "sketch_healthy",
+        "seed": 6,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 8,
+        "harm_exposed_v2": 560,
+        "harm_total_v2": 560,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "sketch_healthy",
+        "seed": 6,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 11,
+        "harm_exposed_v2": 792,
+        "harm_total_v2": 792,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "sketch_healthy",
+        "seed": 6,
+        "outcome": "false_pause_benign",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 45,
+        "harm_total_v2": 45,
+        "pause_reason": "NAIVE_SHORT_WINDOW:i2@t3",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "coarse_healthy",
+        "seed": 6,
+        "outcome": "evidence_escalation",
+        "action_tick": 7,
+        "release_tick": null,
+        "harm_exposed_v2": 56,
+        "harm_total_v2": 56,
+        "pause_reason": "HOLD_CAP_ESCALATE:证据长期不足，升级人工/暂停推进",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "coarse_healthy",
+        "seed": 6,
+        "outcome": "evidence_escalation",
+        "action_tick": 12,
+        "release_tick": null,
+        "harm_exposed_v2": 102,
+        "harm_total_v2": 102,
+        "pause_reason": "EXTEND_CAP",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "coarse_healthy",
+        "seed": 6,
+        "outcome": "false_pause_benign",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 53,
+        "harm_total_v2": 53,
+        "pause_reason": "NAIVE_SHORT_WINDOW:i2@t3",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "fast_regression",
+        "seed": 6,
+        "outcome": "correct_pause_regression",
+        "action_tick": 0,
+        "release_tick": null,
+        "harm_exposed_v2": 9,
+        "harm_total_v2": 9,
+        "pause_reason": "TRIPWIRE_LATENCY:快速绊线：p99 保守比值下界 2.84 ≥ 2.0，立即暂停。",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "fast_regression",
+        "seed": 6,
+        "outcome": "correct_pause_regression",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 47,
+        "harm_total_v2": 47,
+        "pause_reason": "EXTEND_CONFIRMED:Q500_REGRESSION_CONFIRMED",
+        "final_decision": "BLOCK"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "fast_regression",
+        "seed": 6,
+        "outcome": "correct_pause_regression",
+        "action_tick": 0,
+        "release_tick": null,
+        "harm_exposed_v2": 9,
+        "harm_total_v2": 9,
+        "pause_reason": "NAIVE_AVG_Q99_RATIO=3.05@t0",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "rare_peak_storm",
+        "seed": 6,
+        "outcome": "correct_pause_regression",
+        "action_tick": 5,
+        "release_tick": null,
+        "harm_exposed_v2": 516,
+        "harm_total_v2": 516,
+        "pause_reason": "Q999_REGRESSION_CONFIRMED:p99.9 候选/基线=3.97，保守下界 3.42 ≥ 阻断线 1.5；回归已被分布证据确认（候选 30815ms vs 基线 7769ms）。",
+        "final_decision": "BLOCK"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "rare_peak_storm",
+        "seed": 6,
+        "outcome": "correct_pause_regression",
+        "action_tick": 7,
+        "release_tick": null,
+        "harm_exposed_v2": 769,
+        "harm_total_v2": 769,
+        "pause_reason": "EXTEND_CONFIRMED:Q999_REGRESSION_CONFIRMED",
+        "final_decision": "BLOCK"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "rare_peak_storm",
+        "seed": 6,
+        "outcome": "correct_pause_regression",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 100,
+        "harm_total_v2": 100,
+        "pause_reason": "NAIVE_SHORT_WINDOW:i2@t3",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "transient_blip",
+        "seed": 6,
+        "outcome": "acute_event_contained",
+        "action_tick": 0,
+        "release_tick": null,
+        "harm_exposed_v2": 8365,
+        "harm_total_v2": 8365,
+        "pause_reason": "TRIPWIRE_LATENCY:快速绊线：p99 保守比值下界 392.19 ≥ 2.0，立即暂停。",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "transient_blip",
+        "seed": 6,
+        "outcome": "missed_acute_event",
+        "action_tick": null,
+        "release_tick": 11,
+        "harm_exposed_v2": 9223,
+        "harm_total_v2": 9223,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "transient_blip",
+        "seed": 6,
+        "outcome": "acute_event_contained",
+        "action_tick": 0,
+        "release_tick": null,
+        "harm_exposed_v2": 8365,
+        "harm_total_v2": 8365,
+        "pause_reason": "NAIVE_AVG_Q99_RATIO=426.21@t0",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "error_storm",
+        "seed": 6,
+        "outcome": "correct_pause_regression",
+        "action_tick": 0,
+        "release_tick": null,
+        "harm_exposed_v2": 253,
+        "harm_total_v2": 253,
+        "pause_reason": "TRIPWIRE_ERROR_RATE:快速绊线：最新窗口错误率 Wilson 下界 2.58% > 1.0%，立即暂停。",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "error_storm",
+        "seed": 6,
+        "outcome": "correct_pause_regression",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 972,
+        "harm_total_v2": 972,
+        "pause_reason": "EXTEND_CONFIRMED:ERROR_RATE_BREACH",
+        "final_decision": "BLOCK"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "error_storm",
+        "seed": 6,
+        "outcome": "correct_pause_regression",
+        "action_tick": 0,
+        "release_tick": null,
+        "harm_exposed_v2": 253,
+        "harm_total_v2": 253,
+        "pause_reason": "NAIVE_ERROR_RATE=3.026%@t0",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "healthy_fine",
+        "seed": 7,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 8,
+        "harm_exposed_v2": 619,
+        "harm_total_v2": 619,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "healthy_fine",
+        "seed": 7,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 11,
+        "harm_exposed_v2": 833,
+        "harm_total_v2": 833,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "healthy_fine",
+        "seed": 7,
+        "outcome": "false_pause_benign",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 62,
+        "harm_total_v2": 62,
+        "pause_reason": "NAIVE_SHORT_WINDOW:i2@t3",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "restart_churn",
+        "seed": 7,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 8,
+        "harm_exposed_v2": 619,
+        "harm_total_v2": 619,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "restart_churn",
+        "seed": 7,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 11,
+        "harm_exposed_v2": 825,
+        "harm_total_v2": 825,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "restart_churn",
+        "seed": 7,
+        "outcome": "false_pause_benign",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 56,
+        "harm_total_v2": 56,
+        "pause_reason": "NAIVE_SHORT_WINDOW:i0@t3",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "missing_reports",
+        "seed": 7,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 9,
+        "harm_exposed_v2": 668,
+        "harm_total_v2": 668,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "missing_reports",
+        "seed": 7,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 11,
+        "harm_exposed_v2": 830,
+        "harm_total_v2": 830,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "missing_reports",
+        "seed": 7,
+        "outcome": "false_pause_benign",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 60,
+        "harm_total_v2": 60,
+        "pause_reason": "NAIVE_SHORT_WINDOW:i2@t3",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "sketch_healthy",
+        "seed": 7,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 8,
+        "harm_exposed_v2": 622,
+        "harm_total_v2": 622,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "sketch_healthy",
+        "seed": 7,
+        "outcome": "correct_release",
+        "action_tick": null,
+        "release_tick": 12,
+        "harm_exposed_v2": 937,
+        "harm_total_v2": 937,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "sketch_healthy",
+        "seed": 7,
+        "outcome": "false_pause_benign",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 60,
+        "harm_total_v2": 60,
+        "pause_reason": "NAIVE_SHORT_WINDOW:i2@t3",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "coarse_healthy",
+        "seed": 7,
+        "outcome": "evidence_escalation",
+        "action_tick": 7,
+        "release_tick": null,
+        "harm_exposed_v2": 66,
+        "harm_total_v2": 66,
+        "pause_reason": "HOLD_CAP_ESCALATE:证据长期不足，升级人工/暂停推进",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "coarse_healthy",
+        "seed": 7,
+        "outcome": "evidence_escalation",
+        "action_tick": 12,
+        "release_tick": null,
+        "harm_exposed_v2": 107,
+        "harm_total_v2": 107,
+        "pause_reason": "EXTEND_CAP",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "coarse_healthy",
+        "seed": 7,
+        "outcome": "false_pause_benign",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 62,
+        "harm_total_v2": 62,
+        "pause_reason": "NAIVE_SHORT_WINDOW:i2@t3",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "fast_regression",
+        "seed": 7,
+        "outcome": "correct_pause_regression",
+        "action_tick": 0,
+        "release_tick": null,
+        "harm_exposed_v2": 15,
+        "harm_total_v2": 15,
+        "pause_reason": "TRIPWIRE_LATENCY:快速绊线：p99 保守比值下界 2.69 ≥ 2.0，立即暂停。",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "fast_regression",
+        "seed": 7,
+        "outcome": "correct_pause_regression",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 51,
+        "harm_total_v2": 51,
+        "pause_reason": "EXTEND_CONFIRMED:Q500_REGRESSION_CONFIRMED",
+        "final_decision": "BLOCK"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "fast_regression",
+        "seed": 7,
+        "outcome": "correct_pause_regression",
+        "action_tick": 0,
+        "release_tick": null,
+        "harm_exposed_v2": 15,
+        "harm_total_v2": 15,
+        "pause_reason": "NAIVE_AVG_Q99_RATIO=2.83@t0",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "rare_peak_storm",
+        "seed": 7,
+        "outcome": "correct_pause_regression",
+        "action_tick": 5,
+        "release_tick": null,
+        "harm_exposed_v2": 558,
+        "harm_total_v2": 558,
+        "pause_reason": "Q999_REGRESSION_CONFIRMED:p99.9 候选/基线=3.73，保守下界 3.20 ≥ 阻断线 1.5；回归已被分布证据确认（候选 31628ms vs 基线 8472ms）。",
+        "final_decision": "BLOCK"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "rare_peak_storm",
+        "seed": 7,
+        "outcome": "correct_pause_regression",
+        "action_tick": 7,
+        "release_tick": null,
+        "harm_exposed_v2": 740,
+        "harm_total_v2": 740,
+        "pause_reason": "EXTEND_CONFIRMED:Q999_REGRESSION_CONFIRMED",
+        "final_decision": "BLOCK"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "rare_peak_storm",
+        "seed": 7,
+        "outcome": "correct_pause_regression",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 106,
+        "harm_total_v2": 106,
+        "pause_reason": "NAIVE_SHORT_WINDOW:i2@t3",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "transient_blip",
+        "seed": 7,
+        "outcome": "acute_event_contained",
+        "action_tick": 0,
+        "release_tick": null,
+        "harm_exposed_v2": 7592,
+        "harm_total_v2": 7592,
+        "pause_reason": "TRIPWIRE_LATENCY:快速绊线：p99 保守比值下界 374.70 ≥ 2.0，立即暂停。",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "transient_blip",
+        "seed": 7,
+        "outcome": "missed_acute_event",
+        "action_tick": null,
+        "release_tick": 11,
+        "harm_exposed_v2": 8413,
+        "harm_total_v2": 8413,
+        "pause_reason": null,
+        "final_decision": "PASS"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "transient_blip",
+        "seed": 7,
+        "outcome": "acute_event_contained",
+        "action_tick": 0,
+        "release_tick": null,
+        "harm_exposed_v2": 7592,
+        "harm_total_v2": 7592,
+        "pause_reason": "NAIVE_AVG_Q99_RATIO=397.45@t0",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "tiered",
+        "scenario": "error_storm",
+        "seed": 7,
+        "outcome": "correct_pause_regression",
+        "action_tick": 0,
+        "release_tick": null,
+        "harm_exposed_v2": 235,
+        "harm_total_v2": 235,
+        "pause_reason": "TRIPWIRE_ERROR_RATE:快速绊线：最新窗口错误率 Wilson 下界 2.63% > 1.0%，立即暂停。",
+        "final_decision": "HOLD"
+      },
+      {
+        "strategy": "extend_first",
+        "scenario": "error_storm",
+        "seed": 7,
+        "outcome": "correct_pause_regression",
+        "action_tick": 3,
+        "release_tick": null,
+        "harm_exposed_v2": 990,
+        "harm_total_v2": 990,
+        "pause_reason": "EXTEND_CONFIRMED:ERROR_RATE_BREACH",
+        "final_decision": "BLOCK"
+      },
+      {
+        "strategy": "pause_now",
+        "scenario": "error_storm",
+        "seed": 7,
+        "outcome": "correct_pause_regression",
+        "action_tick": 0,
+        "release_tick": null,
+        "harm_exposed_v2": 235,
+        "harm_total_v2": 235,
+        "pause_reason": "NAIVE_ERROR_RATE=3.100%@t0",
+        "final_decision": "HOLD"
+      }
+    ]
+  },
+  "invariant_failures": []
+}
